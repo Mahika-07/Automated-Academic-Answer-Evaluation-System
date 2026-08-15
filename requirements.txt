@@ -1,0 +1,22 @@
+# Core dependencies
+google-genai>=0.3.0
+pdf2image>=1.16.3
+Pillow>=9.0.0
+numpy>=1.22.0
+python-dotenv>=0.20.0
+
+# Hybrid retrieval: BM25 (built-in) + sentence embeddings + FAISS + cross-encoder reranking
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.2
+torch>=1.10.0
+
+# Interface dependencies
+streamlit>=1.11.0
+
+# System dependencies (install separately)
+# macOS: brew install poppler
+# Ubuntu/Debian: apt-get install poppler-utils
+# Windows: conda install -c conda-forge poppler
+
+# Install all Python packages
+# pip install -r requirements.txt

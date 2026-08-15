@@ -1,0 +1,30 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# API keys / credentials
+*.key
+*.pem
+
+# Local caches
+.cache/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Generated runtime output
+data/output/
+data/results/
